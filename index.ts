@@ -175,9 +175,10 @@ async function main() {
         tokenOut: WETH,
         fee: FEE_TIER,
         recipient: account.address,
-        deadline: BigInt(Math.floor(Date.now() / 1000)),
+        // deadline: BigInt(Math.floor(Date.now() / 1000)),
+        deadline: BigInt(Math.floor(Date.now() / 1000) - 60 * 10), // showcase failure with past deadline
         amountIn,
-        amountOutMinimum: 0n, // @note to showcase tutorial 1
+        amountOutMinimum: 0n,
         sqrtPriceLimitX96: 0n,
       },
     ],
