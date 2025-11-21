@@ -1,0 +1,21 @@
+{
+  "name": "bb-linea-swap",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "tsx index.ts"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "ethers": "^6.13.5",
+    "permissionless": "^0.2.0",
+    "viem": "^2.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.10",
+    "tsx": "^3.13.0"
+  }
+}
